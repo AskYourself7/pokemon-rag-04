@@ -201,7 +201,7 @@ def _render_chat_tab(index, df):
 
         st.subheader('② RAG 프롬프트')
         rag_prompt = rag.build_prompt(question, results)
-        st.code(rag_prompt, language='text')
+        st.text_area('RAG 프롬프트 (복사해서 사용)', value=rag_prompt, height=300, disabled=True)
 
     with col_right:
         _render_answer_check(df, question)
